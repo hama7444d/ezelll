@@ -12,7 +12,7 @@
     "anti-spam": "^0.2.7",
     "http": "^0.0.0",
     "node-cmd": "^3.0.0",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "array-sort": "^1.0.0",
     "ascii-data-table": "^2.1.1",
     "common-tags": "^1.8.0",
